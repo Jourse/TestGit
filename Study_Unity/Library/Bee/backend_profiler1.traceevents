@@ -1,0 +1,466 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1795287328880939, "dur":1234, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287328882177, "dur":39, "ph":"X", "name": "Tundra",  "args": { "detail":"RemoveStaleOutputs" }}
+,{ "pid":12345, "tid":0, "ts":1795287328882235, "dur":14, "ph":"X", "name": "Tundra",  "args": { "detail":"PrepareNodes" }}
+,{ "pid":12345, "tid":0, "ts":1795287328882249, "dur":232, "ph":"X", "name": "Tundra",  "args": { "detail":"BuildQueueInit" }}
+,{ "pid":12345, "tid":0, "ts":1795287328882503, "dur":720, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287328883224, "dur":0, "ph":"X", "name": "SortWorkingStack",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346601, "dur":185, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346786, "dur":16, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346802, "dur":4, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346806, "dur":10, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346816, "dur":2, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346818, "dur":7, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346825, "dur":3, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346829, "dur":8, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346837, "dur":3, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346840, "dur":8, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346848, "dur":3, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346851, "dur":7, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346858, "dur":0, "ph":"X", "name": "SharedResourceDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332346879, "dur":3, "ph":"X", "name": "BuildQueueDestroyTail",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332347363, "dur":29819, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1795287328883157, "dur":184, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287328883342, "dur":4861, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287328888203, "dur":59129, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":1, "ts":1795287328947336, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287330212100, "dur":5008, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":1, "ts":1795287330217142, "dur":657, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank.exe" }}
+,{ "pid":12345, "tid":1, "ts":1795287330217804, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287330217814, "dur":1765, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank.exe" }}
+,{ "pid":12345, "tid":1, "ts":1795287330219604, "dur":68, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":1, "ts":1795287330219675, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287330219953, "dur":1060477, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":1, "ts":1795287331280452, "dur":1636, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331282094, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331282107, "dur":802, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331282922, "dur":1778, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331284706, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331284717, "dur":951, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331285681, "dur":2059, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331287765, "dur":10, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331287786, "dur":2402, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331290209, "dur":1926, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331292146, "dur":6, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331292176, "dur":5235, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331297489, "dur":1568, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331299061, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331299066, "dur":2485, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331301573, "dur":1036, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331302614, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331302623, "dur":1354, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331304001, "dur":2068, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331306125, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331306137, "dur":6135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331312293, "dur":6264, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331318565, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331318576, "dur":2196, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331320792, "dur":1164, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331321959, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331321966, "dur":2031, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331324015, "dur":2379, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIWidgetsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331326491, "dur":12, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331326527, "dur":4642, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIWidgetsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331331183, "dur":837, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331332023, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331332030, "dur":3920, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331335987, "dur":2222, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331338213, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331338221, "dur":8386, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331346633, "dur":925, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331347565, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331347577, "dur":5572, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331353165, "dur":1092, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331354262, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331354272, "dur":1851, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331356137, "dur":1291, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331357442, "dur":8, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331357474, "dur":5356, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331362858, "dur":1031, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331363893, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331363901, "dur":2390, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331366305, "dur":1089, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331367397, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331367402, "dur":9292, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331376738, "dur":2307, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331379050, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331379058, "dur":5192, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331384874, "dur":1854, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331386734, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331386744, "dur":9187, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331395947, "dur":1368, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331397322, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331397334, "dur":4885, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331402232, "dur":922, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331403157, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331403161, "dur":9420, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331412600, "dur":1613, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331414216, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331414221, "dur":3785, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331418022, "dur":2063, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331420092, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331420127, "dur":2647, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331422794, "dur":1717, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331424517, "dur":8, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331424547, "dur":2994, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331427603, "dur":1390, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331429000, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331429012, "dur":2749, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331431783, "dur":2746, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331434533, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331434542, "dur":1603, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331436158, "dur":1363, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331437527, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331437535, "dur":1640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331439195, "dur":1258, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331440457, "dur":7, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331440473, "dur":4116, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331444616, "dur":1773, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331446394, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331446403, "dur":1356, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331447784, "dur":2848, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331450635, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331450642, "dur":2105, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331452764, "dur":1055, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331453822, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331453831, "dur":14074, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331467936, "dur":1182, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331469122, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331469131, "dur":990, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331470140, "dur":9986, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331480129, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331480140, "dur":15067, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331495227, "dur":55343, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331550578, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331550597, "dur":15474, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":1, "ts":1795287331566086, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":1, "ts":1795287331566103, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331566108, "dur":18640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":1, "ts":1795287331584769, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":1, "ts":1795287331584788, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331584798, "dur":26373, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":1, "ts":1795287331611259, "dur":87, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/level0" }}
+,{ "pid":12345, "tid":1, "ts":1795287331611354, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1795287331611382, "dur":16818, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/level0" }}
+,{ "pid":12345, "tid":1, "ts":1795287331628229, "dur":718386, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328883003, "dur":265, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328883270, "dur":4808, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328888088, "dur":1, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1795287328888095, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328890025, "dur":434, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1795287328890468, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1795287328890498, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328892331, "dur":7029, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/app.info" }}
+,{ "pid":12345, "tid":2, "ts":1795287328899384, "dur":435, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1795287328899823, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328900940, "dur":11217, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1795287328912181, "dur":18588, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1795287328930773, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328930781, "dur":1529, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1795287328932333, "dur":42, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1795287328932378, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328932387, "dur":2598, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":2, "ts":1795287328935008, "dur":47, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":2, "ts":1795287328935088, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287328935098, "dur":2494, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":2, "ts":1795287328937618, "dur":2465809, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331403431, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331403672, "dur":30564, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331434266, "dur":1031, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331435305, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331435316, "dur":1646, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331436991, "dur":16295, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331453290, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331453311, "dur":9540, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331462870, "dur":812, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331463689, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331463706, "dur":4448, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331468168, "dur":6115, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331474290, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331474301, "dur":5238, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331479563, "dur":3933, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331483502, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331483514, "dur":3396, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331486939, "dur":4802, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331491759, "dur":11, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331491790, "dur":4179, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331495997, "dur":32164, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331528164, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331528175, "dur":1697, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331529888, "dur":3280, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331533175, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331533194, "dur":1997, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331535215, "dur":5037, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331540262, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331540277, "dur":9467, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331549783, "dur":1395, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331551183, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331551223, "dur":14816, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":2, "ts":1795287331566061, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":2, "ts":1795287331566080, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331566088, "dur":19074, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":2, "ts":1795287331585175, "dur":179, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1795287331585357, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331585362, "dur":19257, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1795287331604641, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/level1" }}
+,{ "pid":12345, "tid":2, "ts":1795287331604659, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1795287331604668, "dur":19312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/level1" }}
+,{ "pid":12345, "tid":2, "ts":1795287331624003, "dur":722594, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287328883679, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287328883679, "dur":4848, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287328888528, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1795287328888638, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287328901309, "dur":3621, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1795287328904949, "dur":40, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1795287328904991, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287328905527, "dur":8103, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":3, "ts":1795287328913658, "dur":56, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1795287328913717, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287328913740, "dur":1403, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1795287328915166, "dur":28319, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1795287328943489, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287328943497, "dur":1269354, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1795287330212871, "dur":1247051, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1795287331459930, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287331459943, "dur":4749, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":3, "ts":1795287331464718, "dur":18978, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331483699, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287331483706, "dur":5014, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331488736, "dur":39139, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331527883, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287331527897, "dur":1669, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331529584, "dur":9593, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331539188, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287331539204, "dur":7218, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331546486, "dur":55382, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331601898, "dur":923, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287331602927, "dur":16460, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":3, "ts":1795287331619409, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":3, "ts":1795287331619427, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1795287331619432, "dur":11186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":3, "ts":1795287331630639, "dur":715975, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287328883429, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287328883429, "dur":5099, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287328888529, "dur":31437, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1795287328920009, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287328920050, "dur":1174, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1795287328921241, "dur":33, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":4, "ts":1795287328921276, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287328922187, "dur":7749, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":4, "ts":1795287328929957, "dur":41, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":4, "ts":1795287328930000, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287328930024, "dur":3137, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":4, "ts":1795287328933176, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":4, "ts":1795287328933207, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287328933213, "dur":2884, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":4, "ts":1795287328936114, "dur":2395523, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331331641, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331334223, "dur":2185, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331336430, "dur":1411, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331337848, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331337861, "dur":6357, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331344248, "dur":1091, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331345346, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331345358, "dur":17727, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331363107, "dur":1348, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331364458, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331364464, "dur":2037, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331366513, "dur":601, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331367120, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331367134, "dur":9549, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331377137, "dur":998, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331378158, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331378183, "dur":2024, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331380222, "dur":1735, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331381984, "dur":10, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331382020, "dur":2646, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331384680, "dur":1391, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331386079, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331386088, "dur":9695, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331395816, "dur":1558, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331397377, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331397383, "dur":4406, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331401804, "dur":949, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331402759, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331402768, "dur":5583, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331408434, "dur":2037, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331410482, "dur":6, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331410499, "dur":1943, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331412510, "dur":922, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331413453, "dur":27, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331413501, "dur":3675, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331417204, "dur":683, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331417893, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331417904, "dur":1127, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331419047, "dur":1179, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331420229, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331420236, "dur":2188, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331422446, "dur":36221, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331458672, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331458683, "dur":9722, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331468424, "dur":7732, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331476170, "dur":9, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331476205, "dur":3857, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331495457, "dur":49604, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331545091, "dur":11, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331545130, "dur":17755, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":4, "ts":1795287331562919, "dur":21, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":4, "ts":1795287331562943, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331562969, "dur":6676, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":4, "ts":1795287331569665, "dur":17, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":4, "ts":1795287331569685, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331569692, "dur":15369, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":4, "ts":1795287331585086, "dur":174, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":4, "ts":1795287331585263, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331585268, "dur":18784, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":4, "ts":1795287331604088, "dur":22, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/level1.resS" }}
+,{ "pid":12345, "tid":4, "ts":1795287331604113, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331604127, "dur":16233, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/level1.resS" }}
+,{ "pid":12345, "tid":4, "ts":1795287331620380, "dur":212, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/boot.config" }}
+,{ "pid":12345, "tid":4, "ts":1795287331620595, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1795287331620603, "dur":10088, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/boot.config" }}
+,{ "pid":12345, "tid":4, "ts":1795287331630711, "dur":715894, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287328883120, "dur":182, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287328883302, "dur":5315, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287328888618, "dur":385, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":5, "ts":1795287328889006, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287328904896, "dur":10294, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":5, "ts":1795287328919062, "dur":48, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":5, "ts":1795287328919116, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287328919125, "dur":11167, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":5, "ts":1795287328930307, "dur":1290203, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1795287330220518, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287330220529, "dur":39773, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1795287330260330, "dur":795028, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331055364, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331055977, "dur":1654, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331057652, "dur":68556, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331126213, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331126258, "dur":881, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331127151, "dur":34078, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331161252, "dur":11, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331161286, "dur":121039, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331282341, "dur":1132, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331283479, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331283489, "dur":2030, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331285544, "dur":1631, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331287181, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331287195, "dur":1344, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331288552, "dur":10442, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331299000, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331299012, "dur":2314, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331301344, "dur":651, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331302000, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331302009, "dur":1065, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331303093, "dur":1755, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331304854, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331304865, "dur":8208, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331313111, "dur":6366, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331319484, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331319497, "dur":1966, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331321479, "dur":1431, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331322917, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331322929, "dur":2495, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331325474, "dur":2421, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331327900, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331327912, "dur":3767, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331331698, "dur":8229, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331339935, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331339950, "dur":11811, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331351777, "dur":1311, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331353095, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331353103, "dur":1257, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331354374, "dur":647, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331355025, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331355031, "dur":1532, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331356574, "dur":1891, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331358475, "dur":1238, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331359752, "dur":1657, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331361425, "dur":1904, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331363332, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331363339, "dur":2589, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331365946, "dur":1239, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331367187, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331367193, "dur":9577, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331376804, "dur":2361, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331379167, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331379173, "dur":5444, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331384638, "dur":904, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331385548, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331385581, "dur":10488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331396088, "dur":1289, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331397381, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331397386, "dur":4437, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331401835, "dur":1242, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331403080, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331403088, "dur":9043, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331412149, "dur":1722, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331413874, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331413881, "dur":3482, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331417381, "dur":3471, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331420855, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331420861, "dur":2453, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331423328, "dur":1179, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331424517, "dur":7, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331424547, "dur":3978, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331428540, "dur":1351, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AutoStreamingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331429910, "dur":8, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331429940, "dur":6124, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AutoStreamingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331436082, "dur":964, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331437049, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331437055, "dur":2787, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331439860, "dur":2226, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331442105, "dur":8, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331442138, "dur":3700, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331445856, "dur":2063, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331447924, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331447934, "dur":2294, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331450244, "dur":1596, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331451846, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331451858, "dur":1160, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331453035, "dur":1772, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331454813, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331454822, "dur":13201, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331468046, "dur":3168, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331471219, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331471227, "dur":1156, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331472399, "dur":9006, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331481425, "dur":12, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331481457, "dur":7495, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331489852, "dur":43469, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331533324, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331533330, "dur":2055, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331535401, "dur":5241, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331540645, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331540654, "dur":7458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331548176, "dur":8224, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331556410, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331556424, "dur":13216, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":5, "ts":1795287331569665, "dur":19, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":5, "ts":1795287331569686, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331569692, "dur":15364, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":5, "ts":1795287331585078, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":5, "ts":1795287331585095, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331585100, "dur":23135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":5, "ts":1795287331608264, "dur":24, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/level0.resS" }}
+,{ "pid":12345, "tid":5, "ts":1795287331608291, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331608301, "dur":10956, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/level0.resS" }}
+,{ "pid":12345, "tid":5, "ts":1795287331619278, "dur":18, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//tank_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":5, "ts":1795287331619321, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1795287331619329, "dur":11270, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//tank_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":5, "ts":1795287331630625, "dur":715974, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1795287328883280, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1795287328883280, "dur":5383, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1795287328888663, "dur":31444, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":6, "ts":1795287328920110, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1795287328920116, "dur":1132, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":6, "ts":1795287328921263, "dur":19839, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":6, "ts":1795287328941129, "dur":14, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1795287328941176, "dur":1271639, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":6, "ts":1795287330212842, "dur":2097152, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/mystream/MyGame//UnityPlayer.dll" }}
+,{ "pid":12345, "tid":6, "ts":1795287332310016, "dur":8, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1795287332310033, "dur":36508, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/mystream/MyGame//UnityPlayer.dll" }}
+,{ "pid":12345, "tid":6, "ts":1795287332346571, "dur":2, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Player" }}
+,{ "pid":12345, "tid":6, "ts":1795287332346575, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1795287332383746, "dur":2398, "ph":"X", "name": "ProfilerWriteOutput" }
+,
